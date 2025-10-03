@@ -1,3 +1,18 @@
+# 💫 About Me  
+Software Engineer • Big Data Analytics • Cloud & Web Enthusiast  
+
+Passionate about building scalable systems, creating meaningful software solutions, and exploring cutting-edge technologies in AI, data, and full-stack development.  
+
+---
+
+## 🌐 Connect with Me  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fredpenta/)  
+[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://www.tiktok.com/@fredpenta)  
+[![X](https://img.shields.io/badge/Twitter-%23000000.svg?logo=X&logoColor=white)](https://x.com/fredpenta)  
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:fredmeghanpenta@gmail.com)  
+
+---
+
 # 💻 Tech Stack  
 
 <table>
@@ -67,3 +82,48 @@
 </td>
 </tr>
 </table>
+
+---
+
+# 📊 GitHub Stats & Trophies  
+
+<table>
+<tr>
+<td valign="top">
+
+![](https://github-readme-stats.vercel.app/api?username=FREDPENTA5&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)  
+
+</td>
+<td valign="top">
+
+![](https://nirzak-streak-stats.vercel.app/?user=FREDPENTA5&theme=shadow_blue&hide_border=false)  
+
+</td>
+<td valign="top">
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=FREDPENTA5&theme=shadow_blue&hide_border=false&layout=compact)  
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+![](https://github-profile-trophy.vercel.app/?username=FREDPENTA5&theme=radical&no-frame=false&no-bg=true&margin-w=4)  
+
+</td>
+<td valign="top">
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)  
+
+</td>
+<td valign="top">
+
+![](https://github-contributor-stats.vercel.app/api?username=FREDPENTA5&limit=5&theme=dark&combine_all_yearly_contributions=true)  
+
+</td>
+</tr>
+</table>
+
+---
+
+[![](https://visitcount.itsvg.in/api?id=FREDPENTA5&icon=0&color=0)](https://visitcount.itsvg.in)  
